@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Verdia</string>
+    <string name="notification_channel_name">Recordatorios de riego</string>
+    <string name="notification_channel_description">Avisos para regar las plantas de tu jardín</string>
+</resources>
